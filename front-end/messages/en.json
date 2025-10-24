@@ -1,0 +1,99 @@
+{
+  "general" : {
+    "number" : "k"
+  },
+  "sidebar" : {
+    "dashboard": "Dashboard",
+  "calendar" : "Calendar",
+  "profilee": "Public Profile",
+  "my account": "My Account",
+  "network": "Network",
+  "authentication": "Authentication",
+  "checkrole" : "Roles Management",
+  "storeC": "Store - Client",
+  "storeA": "Store - Admin",
+  "storeS": "Store - Services",
+  "ai": "AI Prompt",
+  "invoice": "Invoice Generator",
+  "soon": "Soon",
+  "user" : "User",
+  "apps" : "Apps"
+  },
+  "navbar": {
+    "home": "Home",
+    "calendar": "Calendar",
+    "search": "Search",
+    "addImages": "Add Images",
+    "messaging": "Messaging",
+    "more": "More",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode",
+    "logout": "Logout"
+  },
+  "dashboardhead":{
+    "title" : "Dashboard",
+    "description" : "Central Hub for Personal Customization",
+    "view profile" : "View Profile"
+  },
+  "socials": {
+    "linkedintext" : "Amazing Mates",
+    "youtubetext" : "Lessons Views",
+    "instagramtext" : "New Subscribers",
+    "tiktoktext" : "Stream Audience"
+  },
+  "keencard" : {
+    "connectmessage": "Connect Today & Join the <highlight>KeenThemes</highlight> Network",
+    "connectdescription" : "Enhance your projects with premium themes and templates. Join the KeenThemes community today for top-quality designs and resources.",
+    "connectbutton" : "Get Started"
+  },
+  "highlightscard" : {
+    "header" : "Highlights",
+    "label": "All Time Sales",
+    "store": "Online Store",
+    "facebook" : "facebook",
+    "instagram" : "Instagram"
+  },
+  "meetingcard" : {
+    "title" : "Team Meeting",
+    "time" : "09:00 - 09:30",
+    "description" : "Team meeting to discuss strategies, outline project milestones, define key goals and establish clear timelines.",
+    "location" : "Amsterdam",
+    "loc" : "Location",
+    "team" : "Team",
+    "joinbutton" : "Join Meeting"
+  },
+  "earningscard" : {
+    "months": {
+    "Jan": "Jan",
+    "Feb": "Feb",
+    "Mar": "Mar",
+    "Apr": "Apr",
+    "May": "May",
+    "Jun": "Jun",
+    "Jul": "Jul",
+    "Aug": "Aug",
+    "Sep": "Sep",
+    "Oct": "Oct",
+    "Nov": "Nov",
+    "Dec": "Dec"
+  },
+  "title" : "Earnings",
+  "referrals" : "Referrals Only",
+  "period" : "Select Period",
+  "week" : "This Week",
+  "month" : "This Month",
+  "year" : "This Year"
+  },
+  "dynamictable" : {
+  "teamtitle" : "Events/Appointments",
+  "start": "Start Time",
+    "end": "End Time",
+    "issuer": "Issuer",
+    "actions": "Actions",
+    "status": "Status",
+    "accepted": "Accepted",
+    "rejected": "Rejected",
+    "pending": "Pending",
+  "search" : "Search Events"
+  }
+  }

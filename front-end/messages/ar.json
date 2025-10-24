@@ -1,0 +1,99 @@
+{
+  "general" : {
+    "number" : "ألف "
+  },
+  "sidebar": {
+  "dashboard": "لوحة التحكم",
+  "calendar": "التقويم",
+  "profilee": "الملف الشخصي العام",
+  "my account": "حسابي",
+  "network": "الشبكة",
+  "authentication": "المصادقة",
+  "checkrole" : "إدارة الصلاحيات",
+  "storeC": "المتجر - العميل",
+  "storeA": "المتجر - المدير",
+  "storeS": "المتجر - الخدمات",
+  "ai": "موجه الذكاء الاصطناعي",
+  "invoice": "مولد الفواتير",
+  "soon": "قريبًا",
+  "user" : "المستخدم",
+  "apps" : "التطبيقات"
+},
+  "navbar": {
+    "home": "الرئيسية",
+    "calendar": "التقويم",
+    "search": "بحث",
+    "addImages": "إضافة صور",
+    "messaging": "الرسائل",
+    "more": "المزيد",
+    "lightMode": "الوضع الفاتح",
+    "darkMode": "الوضع الداكن",
+    "logout": "تسجيل الخروج"
+  },
+  "dashboardhead" : {
+    "title" : "لوحة التحكم",
+    "description" : "المركز الرئيسي للتخصيص الشخصي",
+    "view profile" : "عرض الصفحة الشخصية"
+  },
+  "socials": {
+    "linkedintext" : "زملاء مميزون",
+    "youtubetext" : "مشاهدات الدروس",
+    "instagramtext" : "مشتركون جدد",
+    "tiktoktext" : "جمهور البث"
+  },
+  "keencard" : {
+    "connectmessage" :"تواصل اليوم وانضم إلى شبكة <highlight>KeenThemes</highlight>",
+    "connectdescription" : "عزّز مشاريعك بسمات وقوالب متميزة. انضم إلى مجتمع KeenThemes اليوم للحصول على تصاميم وموارد عالية الجودة.",
+    "connectbutton" : "ابدأ الآن"
+  },
+  "highlightscard" : {
+    "header" : "مؤشرات الأداء",
+    "label" : "إجمالي المبيعات",
+    "store": "متجر إلكتروني",
+    "facebook" : "فيسبوك",
+    "instagram" : "إنستغرام"
+  },
+  "meetingcard" : {
+    "title" : "اجتماع الفريق",
+    "time" : "٠٩:٠٠ - ٠٩:٣٠",
+    "description" : "اجتماع الفريق لمناقشة الاستراتيجيات، وتحديد معالم المشروع، ووضع الأهداف الرئيسية، وتحديد جداول زمنية واضحة.",
+    "location" : "أمستردام",
+    "loc" : "الموقع",
+    "team" : "الفريق",
+    "joinbutton" : "انضم إلى الاجتماع"
+  },
+  "earningscard" : {
+    "months": {
+    "Jan": "يناير",
+    "Feb": "فبراير",
+    "Mar": "مارس",
+    "Apr": "أبريل",
+    "May": "مايو",
+    "Jun": "يونيو",
+    "Jul": "يوليو",
+    "Aug": "أغسطس",
+    "Sep": "سبتمبر",
+    "Oct": "أكتوبر",
+    "Nov": "نوفمبر",
+    "Dec": "ديسمبر"
+  },
+  "title" : "الأرباح",
+  "referrals" : "الإحالات فقط",
+  "period" : "اختر الفترة",
+  "week" : "هذا الأسبوع",
+  "month" : "هذا الشهر",
+  "year" : "هذا العام"
+  },
+  "dynamictable": {
+  "teamtitle" : "الأحداث / المواعيد",
+  "start": "وقت البداية",
+  "end": "وقت النهاية",
+  "issuer": "المصدر",
+  "actions": "الإجراءات",
+  "status": "الحالة",
+  "accepted": "مقبول",
+  "rejected": "مرفوض",
+  "pending": "قيد الانتظار",
+  "search" : "ابحث عن أحداث"
+  }
+}
